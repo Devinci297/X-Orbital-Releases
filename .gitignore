@@ -1,0 +1,3 @@
+# Only the page itself lives here. Setups are attached to releases.
+*.exe
+*.zip

@@ -1,0 +1,32 @@
+X-ORBITAL: CREDITS AND THIRD-PARTY NOTICES
+
+X-Orbital is a free fan project by Devinci. It is not affiliated with, sponsored by or endorsed by SpaceX, NASA, Laminar
+Research or any other company or agency. Their names and marks belong to their owners and only name what is shown.
+
+Imagery
+  Earth, clouds and city lights in X-Orbital Sky, and the globe on Crew Dragon's displays:
+    NASA Earth Observatory, Blue Marble Next Generation (December 2004) and Black Marble 2016
+    NASA Goddard Space Flight Center, Blue Marble cloud composite
+    Jeff Schmaltz, NASA MODIS Rapid Response and LANCE/EOSDIS (cloud detail)
+  The images were cropped, recoloured and combined for X-Plane.
+
+Survey data
+  Launch Complexes 39A, 39B and 40 follow the lidar survey of the U.S. Geological Survey, 3D Elevation Program (2018).
+
+Sound
+  Falcon 9 engine roar: NASA, recordings of the IM-2 launch at LC-39A and of Space Shuttle mission STS-87
+    (STS-87 recorded by Andrew L. Klausman)
+  Two thruster sounds of Crew Dragon: XRSound, Douglas E. Beachy, MIT License, below
+  Starship's engine, entry and tower effects: generated with ElevenLabs (elevenlabs.io)
+  Music: generated with OpenAI's sound tool
+  Commentary and crowds: generated with Qwen3-TTS (Alibaba Cloud, Apache License 2.0) and Chatterbox (Resemble AI, MIT License).
+    The voices are invented. None of them is a real person.
+  All other sounds: made for X-Orbital
+
+Models and textures
+  Made for X-Orbital and for ACES, another project by Devinci. The smoke texture was generated with OpenAI's image tool.
+
+Software
+  X-Plane SDK, Sandy Barbour and Ben Supnik, licence below
+  JSON for Modern C++, Niels Lohmann, MIT License, below
+  Setup made with Inno Setup, Jordan Russell and Martijn Laan (jrsoftware.org)
