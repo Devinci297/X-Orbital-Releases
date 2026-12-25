@@ -25,6 +25,10 @@ Load the aircraft on its pad and start the launch from its entry in the **Plugin
 
 The cameras that follow a mission need the free plugin [XP Camera Studio](https://github.com/Devinci297/FS_Camera_Studio) 0.7.1 or newer. Everything else works without it.
 
+## Recommended extra
+
+[X-Plane Map Enhancement](https://www.aiflygo.com) puts satellite imagery on the ground around the launch pads. It is a separate add-on by another developer with a free version, and X-Orbital works without it. The pictures here were taken without it.
+
 ## Pictures
 
 | | |
