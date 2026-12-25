@@ -2,7 +2,9 @@
 
 Spacecraft for X-Plane 12. Launch Falcon 9 and Crew Dragon from Kennedy Space Center to the International Space Station, or fly Starship from Starbase and bring both stages back to the tower. One setup installs the spacecraft, the launch sites, the view from orbit and the mission cameras.
 
-**The first version is coming soon.** It will be on the [releases page](https://github.com/Devinci297/X-Orbital-Releases/releases) · free · X-Plane 12.4.4 or newer · Windows
+**[Download the latest version](https://github.com/Devinci297/X-Orbital-Releases/releases/latest)** · free · X-Plane 12.4.4 or newer · Windows
+
+![Falcon 9 with Crew Dragon climbs past the tower of LC-39A](pictures/falcon-9-lifts-off.jpg)
 
 ## Install
 
@@ -22,6 +24,17 @@ To check your download first, compare it with `SHA256SUMS.txt` on the same page.
 Load the aircraft on its pad and start the launch from its entry in the **Plugins** menu.
 
 The cameras that follow a mission need the free plugin [XP Camera Studio](https://github.com/Devinci297/FS_Camera_Studio) 0.7.1 or newer. Everything else works without it.
+
+## Pictures
+
+| | |
+| --- | --- |
+| ![Crew Dragon a few metres in front of its docking port](pictures/dragon-near-the-station.jpg) Crew Dragon at the space station | ![The touchscreens in the cabin during the docking](pictures/dragon-cabin.jpg) The cabin with its touchscreens |
+| ![A Falcon 9 booster lands on the drone ship](pictures/booster-on-the-drone-ship.jpg) The booster lands on the drone ship | ![Crew Dragon floats in the sea](pictures/splashdown.jpg) Splashdown |
+| ![Starship clears the tower of Pad 2](pictures/starship-lifts-off.jpg) Starship clears the tower | ![Super Heavy between the arms of the tower at sunrise](pictures/super-heavy-in-the-arms.jpg) Super Heavy returns to the tower |
+| ![Starship above the Earth](pictures/earth-from-orbit.jpg) Starship in orbit | ![The Starship factory from the air](pictures/starbase.jpg) The factory at Starbase |
+
+All pictures were taken in X-Plane 12.
 
 ## Update
 

@@ -25,6 +25,7 @@ Sound
 
 Models and textures
   Made for X-Orbital and for ACES, another project by Devinci. The smoke texture was generated with OpenAI's image tool.
+  Shapes and markings were measured in photographs by NASA, SpaceX and others. None of the photographs is part of X-Orbital.
 
 Software
   X-Plane SDK, Sandy Barbour and Ben Supnik, licence below
