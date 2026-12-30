@@ -1,6 +1,6 @@
 # X-Orbital
 
-Spacecraft for X-Plane 12. Launch Falcon 9 and Crew Dragon from Kennedy Space Center to the International Space Station, or fly Starship from Starbase and bring both stages back to the tower. One setup installs the spacecraft, the launch sites, the view from orbit and the mission cameras.
+Spacecraft for X-Plane 12. Launch Falcon 9 and Crew Dragon from Kennedy Space Center to the International Space Station, fly Starship from Starbase and bring both stages back to the tower, send Orion around the Earth on SLS, or land the Space Shuttle at Kennedy. One setup installs the spacecraft, the launch sites, the view from orbit and the mission cameras.
 
 **[Download the latest version](https://github.com/Devinci297/X-Orbital-Releases/releases/latest)** · free · X-Plane 12.4.4 or newer · Windows, and a beta for Mac
 
@@ -33,10 +33,12 @@ To check a download first, compare it with `SHA256SUMS.txt` on the same page.
 | --- | --- | --- |
 | Falcon 9 and Crew Dragon | X-Orbital Falcon 9 | X39A, Kennedy Space Center LC-39A |
 | Starship | X-Orbital Starship | XSB2, Starbase (or XSB1) |
+| SLS and Orion | X-Orbital SLS | X39B, Kennedy Space Center LC-39B |
+| Space Shuttle | X-Orbital Space Shuttle | X39A, Kennedy Space Center LC-39A |
 
-Load the aircraft on its pad and start the launch from its entry in the **Plugins** menu.
+Load the aircraft on its pad and start the launch from its entry in the **Plugins** menu. The two pads of LC-39 change with the spacecraft that you load.
 
-The cameras that follow a mission need the free plugin [XP Camera Studio](https://github.com/Devinci297/FS_Camera_Studio) 0.7.1 or newer, which only exists for Windows. Everything else works without it.
+With Falcon 9 and Starship, move the mouse to the left edge of the screen for the mission cameras. Drag the timeline at the bottom of the picture to go to any moment of the flight.
 
 ## Recommended extra
 
