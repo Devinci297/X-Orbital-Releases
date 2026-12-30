@@ -1,6 +1,6 @@
 # X-Orbital
 
-Spacecraft for X-Plane 12. Launch Falcon 9 and Crew Dragon from Kennedy Space Center to the International Space Station, fly Starship from Starbase and bring both stages back to the tower, send Orion around the Earth on SLS, or land the Space Shuttle at Kennedy. One setup installs the spacecraft, the launch sites, the view from orbit and the mission cameras.
+Spacecraft for X-Plane 12. Launch Falcon 9 and Crew Dragon from Kennedy Space Center to the International Space Station, fly Starship from Starbase and bring both stages back to the tower, send Orion around the Earth on SLS, or bring the Space Shuttle back to the runway at Kennedy. One setup installs the spacecraft, the launch sites, the view from orbit and the mission cameras.
 
 **[Download the latest version](https://github.com/Devinci297/X-Orbital-Releases/releases/latest)** · free · X-Plane 12.4.4 or newer · Windows, and a beta for Mac
 
