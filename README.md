@@ -46,10 +46,13 @@ With Falcon 9 and Starship, move the mouse to the left edge of the screen for th
 
 | | |
 | --- | --- |
-| ![Crew Dragon a few metres in front of its docking port](pictures/dragon-near-the-station.jpg) Crew Dragon at the space station | ![The touchscreens in the cabin during the docking](pictures/dragon-cabin.jpg) The cabin with its touchscreens |
-| ![A Falcon 9 booster lands on the drone ship](pictures/booster-on-the-drone-ship.jpg) The booster lands on the drone ship | ![Crew Dragon floats in the sea](pictures/splashdown.jpg) Splashdown |
-| ![Starship clears the tower of Pad 2](pictures/starship-lifts-off.jpg) Starship clears the tower | ![Super Heavy between the arms of the tower at sunrise](pictures/super-heavy-in-the-arms.jpg) Super Heavy returns to the tower |
-| ![Starship above the Earth](pictures/earth-from-orbit.jpg) Starship in orbit | ![The Starship factory from the air](pictures/starbase.jpg) The factory at Starbase |
+| ![The Space Shuttle climbs out of its smoke at LC-39A](pictures/shuttle-lifts-off.jpg) The Space Shuttle lifts off | ![Discovery above the clouds with its payload bay open](pictures/shuttle-in-orbit.jpg) Discovery in orbit |
+| ![Discovery on its main wheels while the drag chute opens](pictures/shuttle-touches-down.jpg) Back on the runway at Kennedy | ![SLS leaves the mobile launcher at LC-39B](pictures/sls-lifts-off.jpg) SLS lifts off with Orion |
+| ![Both solid boosters fall away from SLS](pictures/sls-boosters-leave.jpg) The solid boosters leave SLS | ![Orion under three parachutes above the sea](pictures/orion-under-parachutes.jpg) Orion before its splashdown |
+| ![Crew Dragon a few metres in front of its docking port](pictures/dragon-near-the-station.jpg) Crew Dragon at the space station | ![The touchscreens in the cabin during the docking](pictures/dragon-cabin.jpg) Dragon's cabin with its touchscreens |
+| ![A Falcon 9 booster lands on the drone ship](pictures/booster-on-the-drone-ship.jpg) The booster lands on the drone ship | ![Crew Dragon floats in the sea](pictures/splashdown.jpg) Crew Dragon after its splashdown |
+| ![Starship clears the tower of Pad 2](pictures/starship-lifts-off.jpg) Starship clears the tower | ![Super Heavy between the arms of the tower with its engines burning](pictures/super-heavy-in-the-arms.jpg) Super Heavy returns to the tower |
+| ![The storyboard at the left edge of the screen beside a climbing Falcon 9](pictures/camera-storyboard.jpg) The storyboard of the mission cameras | ![The Starship factory from the air](pictures/starbase.jpg) The factory at Starbase |
 
 All pictures were taken in X-Plane 12.
 
