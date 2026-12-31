@@ -14,11 +14,11 @@ Spacecraft for X-Plane 12. Launch Falcon 9 and Crew Dragon from Kennedy Space Ce
 
 ## Install on a Mac (beta)
 
-**The Mac version is still 1.0.0, and it has never run on a real Mac yet.** It has Falcon 9 with Crew Dragon, Starship, their launch sites and the view from orbit. SLS, Orion, the Space Shuttle, the mission cameras and the timeline that you can drag are only in the Windows version so far. Parts of it may not work. If you try it, please [tell us how it went](https://github.com/Devinci297/X-Orbital-Releases/issues).
+**Nobody has told us yet whether the Mac version works.** It has everything of the Windows version, and it was built and checked without a Mac. SLS, the Space Shuttle, the mission cameras and the pads that change with your vehicle are new on the Mac with 1.1.0, so expect faults. If you try it, please [tell us how it went](https://github.com/Devinci297/X-Orbital-Releases/issues).
 
-You need macOS 12 or newer, on Apple silicon or Intel, and 2 GB of free space.
+You need macOS 12 or newer, on Apple silicon or Intel, and about 3 GB of free space besides the download. An update from within X-Orbital needs about 6 GB for a moment.
 
-1. Download `X-Orbital-1.0.0-Mac.zip` from the [page of 1.0.0](https://github.com/Devinci297/X-Orbital-Releases/releases/tag/v1.0.0), close X-Plane and open the ZIP.
+1. Download the file that ends in `Mac.zip`, close X-Plane and open the ZIP.
 2. Double-click **Install X-Orbital**. macOS blocks it the first time, because X-Orbital isn't registered with Apple. Click **Done**, not **Move to Trash**.
 3. Open **System Settings > Privacy & Security**, scroll down and click **Open Anyway** next to the line about Install X-Orbital.
 4. Check the X-Plane 12 folder that the installer has found and click **Install**.
